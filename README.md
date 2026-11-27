@@ -11,7 +11,7 @@ kjh0209@kaist.ac.kr · [LinkedIn](https://www.linkedin.com/in/jihyeok-kim-4bb298
 | Project | What it is | Year |
 |---|---|---|
 | [agibot-x2-agent](https://github.com/kjh0209/agibot-x2-agent) | Language-driven home agent for the AgiBot X2 humanoid. Builds its own occupancy map with simulated LiDAR, learns verified room and object labels with a VLM, and acts through a tool-calling LLM. MuJoCo + ROS 2. | 2026 |
-| [cupidcode](https://github.com/kjh0209/cupidcode) | CUPID, a model routing engine for coding agents: picks the model with the best chance of success for each step, verifies, escalates. Paired test vs Opus: 54% lower cost on 16 tasks. I am the founder and CEO. | 2026 |
+| [cupidcode](https://github.com/kjh0209/cupidcode) | CUPID, a model routing engine for coding agents: picks the model with the best chance of success for each step, verifies, escalates. Paired test vs Opus: 50% lower cost on 16 tasks. I am the founder and CEO. | 2026 |
 
 ## Earlier work
 
